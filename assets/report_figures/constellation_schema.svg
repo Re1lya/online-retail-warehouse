@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="592.704pt" height="460.027859pt" viewBox="0 0 592.704 460.027859" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T16:45:21.750637</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.027859
+L 592.704 460.027859
+L 592.704 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 218.081829 121.01577
+L 177.597257 199.89465
+" clip-path="url(#p14109d5db7)" style="fill: none; stroke: #7894a7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 374.622171 121.01577
+L 415.106743 199.89465
+" clip-path="url(#p14109d5db7)" style="fill: none; stroke: #7894a7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 218.081829 207.52809
+L 177.597257 233.82105
+" clip-path="url(#p14109d5db7)" style="fill: none; stroke: #7894a7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 374.622171 207.52809
+L 415.106743 233.82105
+" clip-path="url(#p14109d5db7)" style="fill: none; stroke: #7894a7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 218.081829 294.04041
+L 177.597257 267.74745
+" clip-path="url(#p14109d5db7)" style="fill: none; stroke: #7894a7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 374.622171 294.04041
+L 415.106743 267.74745
+" clip-path="url(#p14109d5db7)" style="fill: none; stroke: #7894a7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 218.081829 380.55273
+L 177.597257 301.67385
+" clip-path="url(#p14109d5db7)" style="fill: none; stroke: #7894a7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 374.622171 380.55273
+L 415.106743 301.67385
+" clip-path="url(#p14109d5db7)" style="fill: none; stroke: #7894a7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 30.773211 326.100858
+L 175.977874 326.100858
+Q 184.074789 326.100858 184.074789 321.011898
+L 184.074789 180.556602
+Q 184.074789 175.467642 175.977874 175.467642
+L 30.773211 175.467642
+Q 22.676297 175.467642 22.676297 180.556602
+L 22.676297 321.011898
+Q 22.676297 326.100858 30.773211 326.100858
+z
+" clip-path="url(#p14109d5db7)" style="fill: #eaf3f5; stroke: #b8cbd6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 416.726126 326.100858
+L 561.930789 326.100858
+Q 570.027703 326.100858 570.027703 321.011898
+L 570.027703 180.556602
+Q 570.027703 175.467642 561.930789 175.467642
+L 416.726126 175.467642
+Q 408.629211 175.467642 408.629211 180.556602
+L 408.629211 321.011898
+Q 408.629211 326.100858 416.726126 326.100858
+z
+" clip-path="url(#p14109d5db7)" style="fill: #eaf3f5; stroke: #b8cbd6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 219.701211 153.076218
+L 373.002789 153.076218
+Q 381.099703 153.076218 381.099703 147.987258
+L 381.099703 94.044282
+Q 381.099703 88.955322 373.002789 88.955322
+L 219.701211 88.955322
+Q 211.604297 88.955322 211.604297 94.044282
+L 211.604297 147.987258
+Q 211.604297 153.076218 219.701211 153.076218
+z
+" clip-path="url(#p14109d5db7)" style="fill: #ffffff; stroke: #b8cbd6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 219.701211 239.588538
+L 373.002789 239.588538
+Q 381.099703 239.588538 381.099703 234.499578
+L 381.099703 180.556602
+Q 381.099703 175.467642 373.002789 175.467642
+L 219.701211 175.467642
+Q 211.604297 175.467642 211.604297 180.556602
+L 211.604297 234.499578
+Q 211.604297 239.588538 219.701211 239.588538
+z
+" clip-path="url(#p14109d5db7)" style="fill: #ffffff; stroke: #b8cbd6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 219.701211 326.100858
+L 373.002789 326.100858
+Q 381.099703 326.100858 381.099703 321.011898
+L 381.099703 267.068922
+Q 381.099703 261.979962 373.002789 261.979962
+L 219.701211 261.979962
+Q 211.604297 261.979962 211.604297 267.068922
+L 211.604297 321.011898
+Q 211.604297 326.100858 219.701211 326.100858
+z
+" clip-path="url(#p14109d5db7)" style="fill: #ffffff; stroke: #b8cbd6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 219.701211 412.613178
+L 373.002789 412.613178
+Q 381.099703 412.613178 381.099703 407.524218
+L 381.099703 353.581242
+Q 381.099703 348.492282 373.002789 348.492282
+L 219.701211 348.492282
+Q 211.604297 348.492282 211.604297 353.581242
+L 211.604297 407.524218
+Q 211.604297 412.613178 219.701211 412.613178
+z
+" clip-path="url(#p14109d5db7)" style="fill: #ffffff; stroke: #b8cbd6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #183650" x="103.375543" y="200.149378" transform="rotate(-0 103.375543 200.149378)">dwd.fact_sales</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(83.375543 237.450385)">销售事实</text>
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(63.375543 251.964984)">有效正向交易明细</text>
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(58.375543 266.454584)">来源行号、单据编号</text>
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(78.375543 281.027777)">四个维度键</text>
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(58.375543 295.586127)">数量、单价、行金额</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #183650" x="489.328457" y="199.566956" transform="rotate(-0 489.328457 199.566956)">dwd.fact_cancellation</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(469.328457 237.396478)">取消事实</text>
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(442.939395 251.998578)">单据以 C 开头的明细</text>
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(444.328457 266.454584)">来源行号、单据编号</text>
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(439.328457 280.988715)">四个维度键、有效标记</text>
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; fill: #243c4e" transform="translate(444.328457 295.586127)">数量、单价、行金额</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #183650" x="296.352" y="113.637058" transform="rotate(-0 296.352 113.637058)">dim.date</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243c4e" x="296.352" y="136.664229" transform="rotate(-0 296.352 136.664229)">日期键、年、季度、月、日</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #183650" x="296.352" y="200.149378" transform="rotate(-0 296.352 200.149378)">dim.product</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243c4e" x="296.352" y="223.157017" transform="rotate(-0 296.352 223.157017)">商品键、编码、名称</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #183650" x="296.352" y="286.661698" transform="rotate(-0 296.352 286.661698)">dim.customer</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243c4e" x="296.352" y="309.699025" transform="rotate(-0 296.352 309.699025)">客户键、编号、首末交易日</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #183650" x="296.352" y="373.174018" transform="rotate(-0 296.352 373.174018)">dim.country</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243c4e" x="296.352" y="396.17697" transform="rotate(-0 296.352 396.17697)">国家键、名称、市场类型</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #183650" x="24.768" y="29.81625" transform="rotate(-0 24.768 29.81625)">销售与取消的星座模型</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 11.5px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5a6d7b" x="24.768" y="52.13625" transform="rotate(-0 24.768 52.13625)">两张业务事实表共享四个维度。每条事实对应原始工作簿中的一行。</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5a6d7b" x="24.768" y="444.96825" transform="rotate(-0 24.768 444.96825)">每个维度成员可对应多条销售和取消明细。两张事实表分别关联维度，按事件发生日期汇总。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p14109d5db7">
+   <rect x="12.96" y="81.15225" width="566.784" height="339.264"/>
+  </clipPath>
+ </defs>
+</svg>

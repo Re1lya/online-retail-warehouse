@@ -1,6 +1,6 @@
 # 在线零售数仓模型设计
 
-我们采用 Kimball 维度建模方法，将销售和取消两个业务过程组织为共享维度的事实模型。梁宁炜负责概念、逻辑、物理设计及 DIM / DWD 开发。
+我们采用 Kimball 维度建模方法，将销售和取消两个业务过程组织为共享四个一致维度的星座模型。梁宁炜负责概念、逻辑、物理设计及 DIM / DWD 开发。
 
 ## 概念设计与总线矩阵
 
@@ -13,7 +13,7 @@
 
 原始事实 `dwd.fact_transaction` 保留全部 541,909 行；业务事实 `dwd.fact_sales` 保留 530,104 条有效正向记录，`dwd.fact_cancellation` 保留 9,288 条取消记录，并用 `is_valid_cancellation` 标记可以计算取消金额的记录。两个业务事实不直接互相连接，通过 `UNION ALL` 形成带交易类型的分析明细，避免关联放大。
 
-![逻辑模型](../assets/report_figures/star_schema.svg)
+![销售与取消的星座模型](../assets/report_figures/constellation_schema.svg)
 
 ## 共享维度
 

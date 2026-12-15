@@ -1,10 +1,11 @@
 flowchart LR
-  raw[ODS 原始记录] --> clean[STG 清洗]
-  clean --> dims[DIM 日期 商品 客户 国家]
-  clean --> all[DWD 全部来源事实]
-  dims --> all
-  all --> sale[DWD 有效销售事实]
-  all --> cancel[DWD 取消事实]
-  sale --> events[DWS 销售与取消事件]
-  cancel --> events
-  events --> cube[ADS CUBE / ROLLUP / 净额]
+  sales["销售事实 dwd.fact_sales"]
+  date["日期 dim.date"]
+  product["商品及业务项目 dim.product"]
+  customer["客户 dim.customer"]
+  country["国家 dim.country"]
+  cancel["取消事实 dwd.fact_cancellation"]
+  sales --- date --- cancel
+  sales --- product --- cancel
+  sales --- customer --- cancel
+  sales --- country --- cancel

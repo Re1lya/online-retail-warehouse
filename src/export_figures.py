@@ -211,18 +211,19 @@ def concept_chart(output: Path) -> None:
     save(fig, output, "concept_model")
 
 
-def star_chart(output: Path) -> None:
-    fig, ax = diagram_canvas("逻辑设计：共享维度与业务事实", "逻辑键唯一性、非空和关联由 dbt 数据测试验证", height=6.2)
-    box(ax, .32, .64, .36, .25, "dwd.fact_transaction", "全部来源记录 · 原始行粒度\n来源行号 · 单据 · 四个维度键\n数量 · 单价 · 金额 · 质量标记", fill=PALE, size=11, title_size=12)
-    box(ax, .32, .34, .36, .21, "dwd.fact_sales", "有效正向来源记录\n来源行号 · 共享维度键 · 度量", fill=PALE,size=11,title_size=12)
-    box(ax, .32, .04, .36, .21, "dwd.fact_cancellation", "C开头来源记录\n共享维度键 · 有效取消标记", fill=PALE,size=11,title_size=12)
-    box(ax, .01, .64, .25, .25, "dim.date", "日期键 · 连续日历\n年 / 季度 / 月 / 日\nISO周 · 月首月末", size=10.5,title_size=12)
-    box(ax, .74, .64, .25, .25, "dim.product", "商品键 · 源代码\n最新非空描述",size=11,title_size=12)
-    box(ax, .01, .19, .25, .27, "dim.customer", "客户键 · 客户编号\n首末次交易 / 购买日\n观察到的国家数", size=10.5,title_size=12)
-    box(ax, .74, .19, .25, .27, "dim.country", "国家键 · 源国家\n本土 / 海外 / 未知",size=11,title_size=12)
-    for start,end in [((.26,.76),(.32,.76)),((.74,.76),(.68,.76)),((.26,.36),(.32,.76)),((.74,.36),(.68,.76)),((.50,.64),(.50,.55)),((.68,.70),(.71,.15)),((.71,.15),(.68,.15))]:arrow(ax,start,end)
-    fig.text(.04,.025,"两类业务事实均由原始事实筛选，使用相同维度；分析时合并事件，不做事实表之间的多对多连接。",fontsize=10,color=MUTED)
-    save(fig,output,"star_schema")
+def constellation_chart(output: Path) -> None:
+    fig, ax = diagram_canvas("销售与取消的星座模型", "两张业务事实表共享四个维度。每条事实对应原始工作簿中的一行。", height=6.2)
+    box(ax, .005, .29, .275, .42, "dwd.fact_sales", "销售事实\n有效正向交易明细\n来源行号、单据编号\n四个维度键\n数量、单价、行金额", fill=PALE, size=10, title_size=12)
+    box(ax, .72, .29, .275, .42, "dwd.fact_cancellation", "取消事实\n单据以 C 开头的明细\n来源行号、单据编号\n四个维度键、有效标记\n数量、单价、行金额", fill=PALE, size=10, title_size=11.2)
+    dims = [("dim.date", "日期键、年、季度、月、日"), ("dim.product", "商品键、编码、名称"),
+            ("dim.customer", "客户键、编号、首末交易日"), ("dim.country", "国家键、名称、市场类型")]
+    for i, (title, body) in enumerate(dims):
+        y = .80 - .255 * i
+        box(ax, .355, y, .29, .165, title, body, size=10, title_size=12)
+        for x, end in [(.355, .28), (.645, .72)]:
+            ax.plot([x, end], [y+.0825, .65-.10*i], color="#7894a7", linewidth=1.5, zorder=1)
+    fig.text(.04, .025, "每个维度成员可对应多条销售和取消明细。两张事实表分别关联维度，按事件发生日期汇总。", fontsize=10, color=MUTED)
+    save(fig, output, "constellation_schema")
 
 
 def architecture_chart(output: Path) -> None:
@@ -280,7 +281,7 @@ def main() -> None:
     monthly_chart(data, args.output)
     country_chart(data, args.output)
     concept_chart(args.output)
-    star_chart(args.output)
+    constellation_chart(args.output)
     architecture_chart(args.output)
     net_chart(data,args.output)
     print(f"已生成6组 PNG/SVG 图，字体：{font}，目录：{args.output}")
